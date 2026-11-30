@@ -14,10 +14,11 @@ I build production web applications end to end, from MongoDB schemas to deployed
 
 ## 🛠️ Tech stack
 
-**Frontend:** React, TypeScript, Redux, Next.js, Angular, Tailwind, Jest
-**Backend:** Node.js, Express, REST APIs, GraphQL, MongoDB, MySQL, DynamoDB
-**Cloud & DevOps:** AWS (Lambda, EC2, S3, SES, SNS), Docker, CI/CD, Git
-**Data & AI:** Claude API integration, Python, Pandas, Power BI, prompt-driven automation
+- **Frontend:** React, TypeScript, Redux, Next.js, D3.js, Angular, Tailwind
+- **Backend:** Node.js, Express, REST APIs, GraphQL, MongoDB, Azure SQL, Postgres, MySQL, DynamoDB
+- **Cloud & DevOps:** AWS (Lambda, EC2, S3, SES, SNS), Azure (Static Web Apps, Functions, Entra ID), Docker, GitHub Actions CI/CD
+- **Testing:** Jest, Playwright
+- **Data & AI:** Claude API integration, Python, Pandas, Power BI, prompt-driven automation
 
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)
@@ -41,9 +42,9 @@ I build production web applications end to end, from MongoDB schemas to deployed
 
 ## 💼 Background
 
-- **Waymade PLC** (UK pharma): internal React + TypeScript apps, Power BI data products used daily by 10+ department heads, Claude API regulatory drafting workflow deployed to the regulatory team
+- **Waymade PLC** (UK pharma): Azure web apps behind Entra SSO, internal React + TypeScript apps, Power BI data products used daily by 10+ department heads, Claude API regulatory drafting workflow deployed to the regulatory team
 - **Blackmont Consulting** (2026): Head of Project Success, led delivery quality across a global consulting division
-- **Nuvepro Technologies**: owned the Lab Administrator Portal end to end (React, Node, MongoDB, Docker, AWS EC2), serving 600+ users; mentored 2 junior developers
+- **Nuvepro Technologies**: owned the Lab Administrator Portal end to end (React, Node, MongoDB, Docker, AWS EC2), used in live customer programmes including a ~600-student university hackathon; mentored 2 junior developers
 
 ## 📫 Get in touch
 
